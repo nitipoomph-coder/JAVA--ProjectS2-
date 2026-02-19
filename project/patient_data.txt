@@ -1,0 +1,20 @@
+Patient ID: 1
+Name: Pahu
+Gender: Male
+Blood Group: A
+Disease: stomach ache
+Admit Date: 2568-03-04
+Room No.: -
+Doctor ID: 1
+Doctor Name: Kunaki
+Discharge Date: -
+Room Charges: 0
+Total Room Charges: 0.0
+No. of Days: 0
+Service Charges: 50
+Billing Date: 2568-03-04
+Payment Mode: Online Payment
+Payment Mode Details : -
+Total Charges: 50.0
+Bill No.: P101
+-----
